@@ -1,5 +1,7 @@
 Angular ptojet
 
+npm install -g @angular/cli
+
 ng new drop-down --no-strict --standalone false --routing false
 
 ng serve
