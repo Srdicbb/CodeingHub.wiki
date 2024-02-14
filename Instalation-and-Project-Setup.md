@@ -2,6 +2,23 @@ Angular ptojet
 
 ng new drop-down --no-strict --standalone false --routing false
 
+ng serve
+
+Material UI
+
+ng add @angular/material
+
+import { MatSlideToggleModule } from '@angular/material/slide-toggle';
+
+@NgModule ({
+  imports: [
+    MatSlideToggleModule,
+  ]
+})
+class AppModule {}
+
+<mat-slide-toggle>Toggle me!</mat-slide-toggle>
+
 .NET 6
 
 dotnet new webapi -n api
