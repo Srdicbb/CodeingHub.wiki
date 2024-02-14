@@ -1,0 +1,1 @@
+camel case pascal case constants define ho we will use this in project
