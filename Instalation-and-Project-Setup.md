@@ -6,6 +6,7 @@ ng new drop-down --no-strict --standalone false --routing false
 
 ng g c component-name
 ng serve
+ng serve -o
 
 Material UI
 
