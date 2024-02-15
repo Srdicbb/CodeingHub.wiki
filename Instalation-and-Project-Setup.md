@@ -2,7 +2,7 @@ Angular ptojet
 
 npm install -g @angular/cli
 
-ng new drop-down --no-strict --standalone false --routing false
+ng new CodeingHub.UI--no-strict --standalone false --routing false
 
 ng g c component-name
 ng g s service-name
