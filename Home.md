@@ -5,5 +5,7 @@ https://www.youtube.com/watch?v=4gPJV96fvno
 Created SSH Key - criptography private public key
 
 
-Fake server: https://www.npmjs.com/package/json-server
-npm i -g json-server
+Fake server documentation:  https://www.npmjs.com/package/json-server
+npm i json-server
+crate db.json file 
+npx json-server db.json
