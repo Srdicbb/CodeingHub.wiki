@@ -10,6 +10,9 @@ npm install @angular/router
 <mat-icon routerLink="/wallet">wallet</mat-icon>
 <mat-icon routerLink="/wallet">rocket_launch</mat-icon>
 
+// Icons https://fonts.google.com/icons
+
+
 
 
 
